@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <h1>☁ SkyCast</h1>
+            <p>Your personal weather companion</p>
+        </header>
+
+        <main>
+
+            <section class="search-section">
+                <form id="form">
+                    <input
+                        type="text"
+                        id="city"
+                        placeholder="Search for a city..."
+                        autocomplete="off"
+                    >
+                    <button type="submit" id="search-btn">
+                        Search
+                    </button>
+                </form>
+                <p id="status">Search for a city to see its weather.</p>
+            </section>
+
+            <section class="current-weather" id="current-weather">
+                <div class="weather-heading">
+                    <div>
+                        <p class="small-label">CURRENT WEATHER</p>
+                        <h2 id="city-name">Welcome!</h2>
+                        <p id="country-name">Discover the weather around you</p>
+                    </div>
+                    <div class="weather-icon" id="weather-icon">🌤️</div>
+                </div>
+
+                <div class="temperature">
+                    <h1 id="temperature">--°C</h1>
+                    <p id="weather-description">Waiting for weather data</p>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail">
+                        <span>🌡️</span>
+                        <p>Feels like</p>
+                        <h3 id="feels-like">--°C</h3>
+                    </div>
+                    <div class="detail">
+                        <span>⬆️</span>
+                        <p>Maximum</p>
+                        <h3 id="max-temp">--°C</h3>
+                    </div>
+                    <div class="detail">
+                        <span>⬇️</span>
+                        <p>Minimum</p>
+                        <h3 id="min-temp">--°C</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <p class="section-subtitle">Plan your days with confidence</p>
+
+                <div class="forecast-container" id="forecast">
+                    <!-- Forecast cards will appear here -->
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Made with ☁️ by Harini | SkyCast Weather Dashboard</p>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
